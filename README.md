@@ -4,4 +4,5 @@ Client-facing performance optimization proposal for the WordPress / WooCommerce 
 
 ## Documents
 
-- [Performance Optimization Proposal (for client approval)](docs/Nelson-MFG-Parts-Performance-Optimization-Proposal.md)
+- [Performance Optimization Proposal (Markdown)](docs/Nelson-MFG-Parts-Performance-Optimization-Proposal.md)
+- [Performance Optimization Proposal (PDF — downloadable)](docs/Nelson-MFG-Parts-Performance-Optimization-Proposal.pdf)
